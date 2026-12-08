@@ -1,0 +1,9 @@
+UMBRAL con Vite + Three.js (WebGL)
+
+Requiere Node.js 20.19+ o 22.12+
+
+  npm install
+  npm run dev       (abre la URL que aparece)
+  npm run build     (genera la carpeta dist para publicar)
+
+No abras index.html con doble clic: necesita el servidor de Vite.
